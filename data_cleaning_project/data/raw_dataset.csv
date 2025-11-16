@@ -1,0 +1,11 @@
+CustomerID,Name,Age,Gender,Email,JoinDate,LastPurchaseDate,Country,TotalSpend
+C001,John Doe,29,Male,john@example.com,2021-05-10,2023-01-12,USA,540.5
+C002,Jane Smith,?,Female,jane@example.com,2020-11-02,2023-02-15,Canada,1020.0
+C003,Michael Adams,41,male,m.adams@example.com,2019-08-20,2022-12-30,USA,799.99
+C004,?,35,Female,?,2022-01-05,2023-03-01,UK,430.0
+C005,Kevin Brown,27,Male,kevin.b@example.com,2020-07-13,?,Australia,?
+C006,Emily White,31,?,emily@example.com,2021-09-10,2023-01-22,USA,670.25
+C007,David Lee,?,Male,david@example.com,2018-03-02,2023-02-01,Singapore,1200
+C008,Alice Tan,38,Female,alice.tan@example.com,?,2023-01-10,Malaysia,950
+C009,Raj Kumar,44,Male,raj_k@example.com,2017-12-01,2023-02-25,India,1125.75
+C010,Meera Singh,28,Female,meera@example.com,2021-02-19,2023-03-18,India,880.0
